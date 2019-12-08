@@ -24,12 +24,12 @@ Also You can scan this HomeKit QR code:
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/button_qrcode.png" width="250"> <br/>
 
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
+<br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/eve-button-app.PNG" class="center" width="350"/>
 
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured)_
  <br/> 
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/eve.gif" width="350"/> </br></br>
 
 
 
