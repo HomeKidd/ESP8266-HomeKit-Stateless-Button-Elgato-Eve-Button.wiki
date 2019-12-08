@@ -24,7 +24,7 @@ Now, you must configure OTA repository as well. It's very important that you con
 
 **Important!!! Make sure to copy this as it is shown!!! Its case-sensitive!**
 
-* OTA repository for **Contact Sensor**:
+* OTA repository for **Eve Button**:
 ```shell
 HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button
 ```
