@@ -14,8 +14,6 @@ _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by h
 <br/>
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
-
 <br/><br/>
 Default  HomeKit code is `545-39-329`.
 <br/>
@@ -25,7 +23,8 @@ Also You can scan this HomeKit QR code:
 <br/>
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/button_qrcode.png" width="250"> <br/>
 
-<br/>
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
 
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured)_
  <br/> 
