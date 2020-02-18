@@ -19,7 +19,7 @@ The PCB has an USB connection for powering the module _and/or_ one 5V/GND input!
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 [USB connector](http://s.click.aliexpress.com/e/_rxdiYi)<br/>
-[12x12x7.3 SMD Button](http://s.click.aliexpress.com/e/_sNK4Ug)
+[12x12x7.3 SMD Button](http://s.click.aliexpress.com/e/_sNK4Ug)<br/>
 [12x12 Button Cap (Red)](https://s.click.aliexpress.com/e/_sBtBYV)
 
 
