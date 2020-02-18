@@ -39,6 +39,9 @@ The PCB has an USB connection for powering the module _and/or_ one 5V/GND input!
 
 ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
 
+## 3D Printable Case
+
+I've designed a simple [3D Printable case](https://www.thingiverse.com/thing:4169452)
 
 ------
 
