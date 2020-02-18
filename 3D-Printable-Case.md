@@ -17,4 +17,16 @@ I've designed a simple 3D printable case which you can download from
 **Anycubic 3D Printers:**
 
 [Anycubic Official Store](https://s.click.aliexpress.com/e/_sFuOxT
+)<br/>
+[Anycubic Global Store](https://s.click.aliexpress.com/e/_swkWZX
 )<br/><br/>
+
+**Printing Materials:**
+
+[Filament Store 1](https://s.click.aliexpress.com/e/_rHJDBP)<br/>
+[Filament Store 2](https://s.click.aliexpress.com/e/_se2t1F)<br/><br/>
+
+[Filament 1KG 1](https://s.click.aliexpress.com/e/_rHJDBP)<br/>
+[Filament 1KG 2](https://s.click.aliexpress.com/e/_se2t1F)<br/>
+[Filament 1KG 3](https://s.click.aliexpress.com/e/_srByqh)<br/>
+[Filament 1KG 4](https://s.click.aliexpress.com/e/_s0UF3J)<br/>
