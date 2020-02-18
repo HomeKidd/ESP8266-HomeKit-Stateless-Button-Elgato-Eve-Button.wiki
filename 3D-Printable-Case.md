@@ -6,7 +6,7 @@ I've designed a simple 3D printable case which you can download from
 
 **If You don't have a 3D Printer yet You can find really good Printers for under 200$!**
 
-[Creality Ender 3](https://s.click.aliexpress.com/e/_sEOGm5)
-[Creality Ender 3 Pro](https://s.click.aliexpress.com/e/_svy6Lr)
-[Creality CR-10](https://s.click.aliexpress.com/e/_sTO5KZ)
-[Creality CR-10 S5](https://s.click.aliexpress.com/e/_sw64nb)
+[Creality Ender 3](https://s.click.aliexpress.com/e/_sEOGm5)<br/>
+[Creality Ender 3 Pro](https://s.click.aliexpress.com/e/_svy6Lr)<br/>
+[Creality CR-10](https://s.click.aliexpress.com/e/_sTO5KZ)<br/>
+[Creality CR-10 S5](https://s.click.aliexpress.com/e/_sw64nb)<br/>
