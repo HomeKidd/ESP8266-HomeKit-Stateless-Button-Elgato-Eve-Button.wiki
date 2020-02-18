@@ -23,8 +23,10 @@ I've designed a simple 3D printable case which you can download from
 
 **Printing Materials:**
 
-[Filament Store 1](https://s.click.aliexpress.com/e/_rHJDBP)<br/>
-[Filament Store 2](https://s.click.aliexpress.com/e/_se2t1F)<br/><br/>
+[Filament Store 1](https://s.click.aliexpress.com/e/_sETdgZ)<br/>
+[Filament Store 2](https://s.click.aliexpress.com/e/_suCRJJ)<br/>
+[Filament Store 3](https://s.click.aliexpress.com/e/_suTdtF)<br/>
+[Filament Store 4](https://s.click.aliexpress.com/e/_sEI5Gv)<br/><br/>
 
 [Filament 1KG 1](https://s.click.aliexpress.com/e/_rHJDBP)<br/>
 [Filament 1KG 2](https://s.click.aliexpress.com/e/_se2t1F)<br/>
