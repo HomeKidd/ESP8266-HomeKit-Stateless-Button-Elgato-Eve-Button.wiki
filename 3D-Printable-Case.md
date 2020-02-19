@@ -8,7 +8,8 @@ I've designed a simple 3D printable case which you can download from
 
 ## If You don't have a 3D Printer yet You can find really good budget printers here:
 
-![](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/ENDER01_1.jpg)
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/ENDER01_1.jpg" width="300"> <br/> 
 
 **Creality 3D Printers:**
 [Creality Official Store](https://s.click.aliexpress.com/e/_siadIH)<br/>
