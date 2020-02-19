@@ -1,12 +1,4 @@
-## 3D Printable case
-
-I've designed a simple 3D printable case which you can download from 
-[Thingiverse](https://www.thingiverse.com/thing:4169452)! 😄
-
-![](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/featured_preview_HomeKid_Button_Buttom.png)
-![](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/featured_preview_HomeKid_Button_Top.png)
-
-## If You don't have a 3D Printer yet You can find really good budget printers here:
+# If You don't have a 3D Printer yet You can find really good budget printers here:
 
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/ENDER01_1.jpg" width="300"> <br/> 
@@ -38,3 +30,13 @@ I've designed a simple 3D printable case which you can download from
 [Filament 1KG 2](https://s.click.aliexpress.com/e/_se2t1F)<br/>
 [Filament 1KG 3](https://s.click.aliexpress.com/e/_srByqh)<br/>
 [Filament 1KG 4](https://s.click.aliexpress.com/e/_s0UF3J)<br/>
+
+
+## 3D Printable case
+
+I've designed a simple 3D printable case which you can download from 
+[Thingiverse](https://www.thingiverse.com/thing:4169452)! 😄
+
+![](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/featured_preview_HomeKid_Button_Buttom.png)
+![](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/featured_preview_HomeKid_Button_Top.png)
+
