@@ -5,7 +5,7 @@ The board dimensions are 40mm x 40mm, and compatible with ESP-12E/F and ESP-07S 
 The PCB has an USB connection for powering the module _and/or_ one 5V/GND input! 
 I've designed a simple [3D Printable case](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/wiki/3D-Printable-Case)
 
-❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
+❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link!** ❗️❗️❗️
 
 **Download PCB files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/HomeKid_Button_1.0.2_Gerber.zip)!**
 
@@ -38,7 +38,7 @@ I've designed a simple [3D Printable case](https://github.com/HomeKidd/ESP8266-H
 |  Serial   |  2.54mm 4P header   | (optional)   |
 |  USB   |  USB female connector  | microUSB-5P-5.9-M   |
 
-❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
+❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link!** ❗️❗️❗️
 
 ------
 
