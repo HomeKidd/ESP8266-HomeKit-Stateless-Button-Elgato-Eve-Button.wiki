@@ -12,7 +12,10 @@ I've designed a simple [3D Printable case](https://github.com/HomeKidd/ESP8266-H
 ![](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/pcb_front.png)
 ![](https://github.com/HomeKidd/ESP8266-HomeKit-Stateless-Button-Elgato-Eve-Button/raw/master/images/pcb_back.png)
 
+
 ## Parts needed for PCB
+
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
