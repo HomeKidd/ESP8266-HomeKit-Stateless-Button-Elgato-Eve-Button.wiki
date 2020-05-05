@@ -1,3 +1,10 @@
+Since these projects are involve some **soldering** I highly recommend to buy a soldering iron before starting assemble it! Personally I'm using a [10$ one](https://s.click.aliexpress.com/e/_dYdgx8W) from Aliexpress, but since I have to solder SMD parts for the PCBs I've ordered a Soldering station like in the picture 😄 
+
+[Soldering Iron](https://s.click.aliexpress.com/e/_dYdgx8W)<br/>
+[Soldering Station 1](https://s.click.aliexpress.com/e/_dXBqt1n)<br/>
+[Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
 ## PCB Design
 
 I've designed a _simple_ PCB for ESP8266 boards.<br/>
@@ -15,7 +22,6 @@ I've designed a simple [3D Printable case](https://github.com/HomeKidd/ESP8266-H
 
 ## Parts needed for PCB
 
-[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
